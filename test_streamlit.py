@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Simple Calculator")
+st.title("Simple Calculator Test")
 
 a = st.number_input("First Number")
 b = st.number_input("Second Number")
